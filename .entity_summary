@@ -1,0 +1,1 @@
+- Kalenderanfrage 2027 (kalenderanfrage_2027): datum[date/datetimeminute], kurztitel[string/text], ort[string/text], kontakt_vorname[string/text], kontakt_nachname[string/text], kontakt_email[string/email], kontakt_telefon[string/tel], veranstalter_name[string/text], veranstalter_anmerkungen[string/textarea]

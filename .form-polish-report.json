@@ -1,0 +1,10 @@
+{
+  "entities": {
+    "Kalenderanfrage 2027": {
+      "placeholders_set": 9,
+      "defaults_keys": ["datum"],
+      "computed_keys": [],
+      "reason": "Reine Erfassungs-Entity für Terminanfragen. Keine Number-Felder, keine applookup-Felder, kein Datumspaar mit Dauer-Berechnung. Nur das Erfassungs-Datum mit Uhrzeit bekommt einen Default (heute)."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "Kalenderanfrage2027Dialog.tsx": {
+    "datum": "Wann ist der Termin?",
+    "kurztitel": "z. B. Yoga-Kurs Herbst",
+    "ort": "z. B. Berlin Mitte",
+    "kontakt_vorname": "z. B. Anna",
+    "kontakt_nachname": "z. B. Schmidt",
+    "kontakt_email": "z. B. anna@example.com",
+    "kontakt_telefon": "z. B. +49 30 123456",
+    "veranstalter_name": "z. B. Yogastudio XYZ",
+    "veranstalter_anmerkungen": "Besonderheiten, Raumverfügbarkeit, Zielgruppe..."
+  }
+}
