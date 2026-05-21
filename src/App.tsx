@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import Kalenderanfrage2027Page from '@/pages/Kalenderanfrage2027Page';
 import PublicFormKalenderanfrage2027 from '@/pages/public/PublicForm_Kalenderanfrage2027';
@@ -26,7 +25,7 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="kalenderanfrage-2027" element={<Kalenderanfrage2027Page />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
